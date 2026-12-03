@@ -1,0 +1,63 @@
+@import url("./global.css");
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-primary-dark);
+    padding: 15px 0;
+    border-bottom: 2px solid var(--color-primary-red);
+}
+
+header img{
+    height: 60px;
+}
+
+header li img{
+    height: 20px;
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+li a{
+    display: flex;
+    align-items: center;
+    color: var(--color-neutral-light);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+}
+
+.btn-primary{
+    background-color: var(--color-secondary-marinho);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: var(--color-neutral-light);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+}
+
+.btn-outline{
+    border: 1px solid var(--color-neutral-light);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: var(--color-neutral-light);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+}
+
+
+
