@@ -1,5 +1,9 @@
 @import url("./global.css");
 
+body {
+    background-color: var(--color-primary-dark);
+}
+
 header{
     display: flex;
     justify-content: flex-start;
@@ -11,4 +15,67 @@ header{
 
 header img{
     height: 60px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 0;
+}
+
+.section-perfis h2{
+    color: var(--color-neutral-light);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+
+.text-highlight {
+    color: var(--color-secondary-shine);
+}
+
+.perfis-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.perfis-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.perfis-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+}
+
+.perfis-card h3 {
+    color: var(--color-neutral-light);
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 400;
+}
+
+button {
+    background-color: var(--color-primary-dark);
+    color: var(--color-neutral-light);
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 16px;
+    padding: 8px 10px;
+    border: 2px solid var(--color-primary-blue);
+    border-radius: 5px;
+}
+
+.section-perfis button {
+    display: block;
+    margin: 60px auto 0;
 }
