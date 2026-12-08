@@ -1,0 +1,14 @@
+@import url("./global.css");
+
+header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: var(--color-neutral-grey);
+    padding: 15px 0;
+    border-bottom: 2px solid var(--color-primary-red);
+}
+
+header img{
+    height: 60px;
+}
