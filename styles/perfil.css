@@ -4,7 +4,7 @@ header{
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    background-color: var(--color-neutral-grey);
+    background-color: var(--color-primary-dark);
     padding: 15px 0;
     border-bottom: 2px solid var(--color-primary-red);
 }
